@@ -1,0 +1,15 @@
+# Dependencies and build output
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+__pycache__/
+.pytest_cache/
+.venv/
+
+# Local settings and model files
+.env*
+*.keras
+*.h5
+/agents
+/images
